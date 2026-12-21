@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+09_pseudo_online.ipynb
+results_pseudo_online.csv
+figures/pseudo_online.png
+09_psuedoonline.ipynb
