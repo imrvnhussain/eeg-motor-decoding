@@ -104,7 +104,6 @@ Figures (`figures/`):
 - **Reproducibility.** CSP results changed with the CPU thread count
   (Subject 1: 0.59 vs 0.64), because interpolated channels make the covariance nearly
   degenerate. All CSP numbers use one thread.
-- 
 
 ## Limitations
 
